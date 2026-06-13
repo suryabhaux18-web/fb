@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Cricxcore</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SMZXC121E6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-SMZXC121E6');
+</script>
+<style>
+html,body{
+margin:0;
+padding:0;
+background:#000;
+overflow:hidden;
+width:100%;
+height:100%;
+}
+
+#main-iframe{
+width:100%;
+height:100%;
+border:none;
+display:block;
+position:absolute;
+top:0;
+left:0;
+}
+
+.telegram-btn{
+position:absolute;
+top:15px;
+left:15px;
+z-index:9999;
+display:flex;
+align-items:center;
+gap:12px;
+background:linear-gradient(135deg,#1e88e5,#1565c0);
+padding:10px 16px;
+border-radius:14px;
+text-decoration:none;
+color:#fff;
+font-size:16px;
+font-weight:600;
+font-family:Arial,sans-serif;
+box-shadow:0 6px 18px rgba(0,0,0,0.5);
+}
+
+.telegram-icon{
+width:34px;
+height:34px;
+background:rgba(255,255,255,0.15);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+border:2px solid #fff;
+}
+
+.telegram-icon svg{
+width:18px;
+height:18px;
+fill:#fff;
+}
+
+.error-msg{
+color:white;
+text-align:center;
+font-family:sans-serif;
+margin-top:20px;
+position:absolute;
+width:100%;
+top:50%;
+transform:translateY(-50%);
+}
+.watermark{
+    position:fixed;
+    left:50%;
+    top:72%;
+    transform:translate(-50%,-50%);
+    display:flex;
+    align-items:center;
+    gap:6px;
+
+    color:rgba(255,255,255,0.75);
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size:20px;
+    font-weight:800;
+    letter-spacing:.3px;
+
+    text-shadow:
+        0 1px 3px rgba(0,0,0,.8);
+
+    z-index:999999;
+    pointer-events:none;
+}
+
+.tg-icon{
+    width:22px;
+    height:22px;
+    filter:drop-shadow(0 1px 2px rgba(0,0,0,.5));
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://t.me/cricxcore" target="_blank" class="telegram-btn">
+
+<div class="telegram-icon">
+<svg viewBox="0 0 24 24">
+<path d="M9.993 15.674l-.398 5.604c.57 0 .817-.245 1.113-.54l2.67-2.557 5.53 4.047c1.014.558 1.734.264 1.987-.939l3.6-16.86.001-.001c.3-1.4-.506-1.95-1.496-1.58L1.27 9.64c-1.37.53-1.35 1.29-.233 1.64l5.68 1.77L19.29 5.73c.59-.39 1.13-.175.69.215"/>
+</svg>
+</div>
+
+<span>Join @Cricxcore</span>
+
+</a>
+
+<iframe id="main-iframe" allowfullscreen allow="encrypted-media; fullscreen; autoplay"></iframe>
+<script>
+
+ <div class="watermark">
+    <svg class="tg-icon" viewBox="0 0 24 24">
+        <path fill="#2AABEE"
+            d="M21.5 3.5L2.9 10.7c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.5c.2.6.1.8.8.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8L23 4.9c.3-1.4-.5-2-1.5-1.4z"/>
+    </svg>
+
+    <span>Cricxcore</span>
+</div>
+
+window.addEventListener('DOMContentLoaded',()=>{
+
+const join = confirm("Join Our Telegram Channel");
+
+if(join){
+location.href = "https://t.me/cricxcore";
+}
+
+const urlParams = new URLSearchParams(window.location.search);
+const id = urlParams.get("id");
+
+const channels = {
+  hindi: "https://fifa-world-cup-live.pages.dev/hindi.html",
+  english: "https://fifa-world-cup-live.pages.dev/english.html",
+  tsn: "https://fifa-world-cup-live.pages.dev/tsn.html",
+  fox-sports: "https://fifa-world-cup-live.pages.dev/fox-sports.html",
+  telemundo: "https://fifa-world-cup-live.pages.dev/telemundo.html",
+  caze-tv: "https://fifa-world-cup-live.pages.dev/caze-tv.html",
+  sportv: "https://fifa-world-cup-live.pages.dev/sportv.html",
+  dsports: "https://fifa-world-cup-live.pages.dev/dsports.html",
+  ios: "https://fifa-world-cup-live.pages.dev/ios.html",
+  fifa: "https://fifa-world-cup-live.pages.dev/fifa1.html",
+  benin: "https://fifa-world-cup-live.pages.dev/benin.html"
+};
+
+const iframe = document.getElementById("main-iframe");
+
+if (channels[id]) {
+    iframe.src = channels[id];
+} else {
+    document.body.innerHTML = "<h2 style='color:white;text-align:center'>Stream not found</h2>";
+}
+
+});
+</script>
+</body>
+</html>
